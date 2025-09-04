@@ -9,7 +9,7 @@
 Este projeto tem como objetivo desenvolver, em Python🐍, um sistema capaz de processar e comparar dados estatísticos dos tribunais brasileiros, utilizando abordagens **sequenciais e paralelas**
 O trabalho visa avaliar o desempenho das versões paralela e não paralela do código e gerar resultados consolidados em arquivos `.csv` e gráficos
 
-## Tecnologias utilizadas
+## Tecnologias utilizadas 💡
 - **Python 3**🐍– linguagem de programação principal  
 - **Pandas**🐼– manipulação e análise de dados em CSV  
 - **NumPy**🔢– operações numéricas e matrizes  
